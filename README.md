@@ -1,1 +1,7 @@
 # Give-code-face
+Quartey Tracy Naa Oyoo. Cohort H. A Prepaid Electricity Calculator. 
+To run main.py, click on run and select run this module or press F5 on the keyboard. Save the file as main.py, and the code should run as no bugs exist.
+https://lovable.dev/projects/41ebfc5e-4601-4f43-ac1e-eeeeb6eb862c
+
+
+
